@@ -4,7 +4,7 @@ name: auth-client-playground-conformance
 
 services:
   mongodb:
-    image: mongo:6.0.13
+    image: mongo:6.0.28
 
   server:
     image: registry.gitlab.com/openid/conformance-suite:${SUITE_TAG:-release-v5.3.5}
